@@ -15,4 +15,4 @@
     </ul>
   </details>
 - [[Common Installation Issues]]
-- [[Changelog]]
+- [CHANGELOG.md](CHANGELOG.md)
